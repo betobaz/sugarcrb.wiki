@@ -4,7 +4,4 @@
 
 ### Login
 
-`
-sugarcrb = Sugarcrb.new(<host>,<username>,<password>,<platform>,<client id>,<client secret>)
-
-`
+`sugarcrb = Sugarcrb.new(<host>,<username>,<password>,<platform>,<client id>,<client secret>)`
