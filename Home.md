@@ -1,3 +1,16 @@
+## Usage
+
+Login
+
+```ruby
+sugarcrb = Sugarcrb.new(<host>,<username>,<password>,<platform>,<client id>,<client secret>)
+
+sugarcrb = Sugarcrb.new("https://instance.sugarondemand.com","admin","xxxxxx","test","sugar","")
+```
+
+Call endpoint
+
+```ruby
 response = @sugarcrm.call "<method>", "<url endpoint>", <data>
 ```
 
